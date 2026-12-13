@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.buu.battlegrounds'
+ compileSdk 35
+ defaultConfig { applicationId 'com.buu.battlegrounds.vision'; minSdk 26; targetSdk 35; versionCode 4; versionName '0.2.2-vision-alpha' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies { implementation 'com.google.mlkit:text-recognition-chinese:16.0.1' }
